@@ -7,4 +7,5 @@ test("Open Website and find Plawright Locators", async({page})=>{
     await page.getByRole('link', { name: 'Kshema Sukriti', exact: true }).click();
     await page.waitForTimeout(1000);
 
+    
 })
