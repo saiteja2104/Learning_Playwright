@@ -4,6 +4,7 @@ test("Open Website and find Plawright Locators", async({page})=>{
     await page.goto("https://kshema.co");
     
     const Logo:Locator=page.locator("header").getByAltText("Kshema General Insurance Limited");
+
     await expect(Logo).toBeVisible();
 
     await page.getByRole('button', { name: 'Crop' }).click();
