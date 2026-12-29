@@ -19,8 +19,6 @@ test("Open Website and find Plawright Locators", async({page})=>{
     await page.getByLabel("Village/Pincode").fill("508244");
 
     await page.locator("//button[text()='Get Quote']/..").getByPlaceholder("Enter mobile number").fill("8019754517");
-
-
     
 
 })
